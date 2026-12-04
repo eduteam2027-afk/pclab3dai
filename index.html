@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="PC LAB 3D" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <meta name="description" content="PC LAB 3D – معمل افتراضي ثلاثي الأبعاد لتعلم مكونات الحاسب الآلي" />
+    <meta name="theme-color" content="#FFFFFF" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <!-- الخطوط (Cairo / Orbitron) مضمّنة داخل البناء عبر @fontsource — لا طلبات لخوادم خارجية عند فتح الموقع -->
+    <title>PC LAB 3D – معمل الحاسب الافتراضي</title>
+  </head>
+  <body>
+    <div id="root">
+      <style>#boot{position:fixed;inset:0;display:flex;flex-direction:column;gap:16px;align-items:center;justify-content:center;background:#F1F7FF;color:#2563EB;font:700 17px Cairo,Segoe UI,Tahoma,sans-serif}#boot .bk{display:flex;gap:6px;padding:14px 16px;border-radius:16px;background:#fff;box-shadow:0 8px 26px rgba(37,99,235,.15)}#boot .bk i{width:10px;height:26px;border-radius:4px;background:linear-gradient(180deg,#2563EB,#06B6D4);animation:bk 1s ease-in-out infinite}#boot .bk i:nth-child(2){animation-delay:.15s;background:linear-gradient(180deg,#14B8A6,#06B6D4)}#boot .bk i:nth-child(3){animation-delay:.3s;background:linear-gradient(180deg,#8B5CF6,#2563EB)}@keyframes bk{0%,100%{transform:scaleY(.45)}50%{transform:scaleY(1)}}@media (prefers-reduced-motion:reduce){#boot .bk i{animation:none}}</style><div id="boot"><span class="bk"><i></i><i></i><i></i></span><span>جارٍ تحميل المعمل…</span></div>
+    </div>
+    <noscript><p style="color:#172554;text-align:center;padding:40px;font-family:Tahoma">يحتاج PC LAB 3D إلى تفعيل JavaScript في المتصفح.</p></noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
